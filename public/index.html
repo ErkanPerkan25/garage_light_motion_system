@@ -1,0 +1,39 @@
+<!--
+Author: Eric Hansson
+Date: 12/07/2023
+Purpose: To show the time and date which the light was on.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESP Firebase App</title>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.8.1/firebase-database.js"></script>
+
+    <script>
+    //web app's Firebase configuration
+    var firebaseConfig = {
+        apiKey: "AIzaSyAcL8MkgQ6nHSGOwjLkRv-hQzWc0mV7uJE",
+        authDomain: "esp-firebase-demo-991d9.firebaseapp.com",
+        databaseURL: "https://esp-firebase-demo-991d9-default-rtdb.firebaseio.com",
+        projectId: "esp-firebase-demo-991d9",
+        storageBucket: "esp-firebase-demo-991d9.appspot.com",
+        messagingSenderId: "450988198256",
+        appId: "1:450988198256:web:43ee6f38f14cc3018fa7b5"
+    };
+    // Initialize Firebase
+    firebase.initializeApp(firebaseConfig);
+    var database = firebase.database();
+</script>
+<script src="app.js" defer></script>
+
+</head>
+<body>
+    <!-- The easy web app to show date and time -->
+    <h1>ESP32 Firebase Web App Example</h1>
+    <p>Date: <span id="date"></span></p>
+    <p>Time: <span id="time"></span></p>
+</body>
+</html>
